@@ -1,0 +1,42 @@
+.navbar {
+  background-color: #d53698;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between; /* מפריד בין הצדדים */
+  align-items: center;
+  position: fixed;
+  top: 150px; /* מתחת ל-Header שגובהו 120px */
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* לוודא שה-navbar מעל כל תוכן אחר */
+}
+
+.leftLinks,
+.rightLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  color: white;
+  background-color: rgba(51, 51, 51, 0.2);
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.navLink:hover {
+  background-color: rgba(51, 51, 51, 0.4);
+}
+
+.navIcon {
+  font-size: 18px;
+}

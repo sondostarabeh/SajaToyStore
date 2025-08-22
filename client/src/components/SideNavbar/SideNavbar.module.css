@@ -1,0 +1,52 @@
+/* ===== SIDE NAVBAR משופר ===== */
+.sideNavbar {
+  position: fixed;
+  top: 210px; /* מתחת ל-header */
+  right: 0;
+  width: 230px;
+  height: 180vh; /* גובה מלא של המסך */
+  background: linear-gradient(180deg, #ff99cc, #ff4da6);
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+  box-shadow: -4px 0 15px rgba(0, 0, 0, 0.15);
+  border-radius: 20px 0 0 20px; /* פינות מעוגלות משמאל */
+  overflow-y: auto;
+}
+
+.sideNavbar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1); /* רקע עדין */
+  transition: all 0.3s ease;
+}
+
+.sideNavbar a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: translateX(-5px); /* תנועה קטנה */
+}
+
+.sideNavbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sideNavbar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 3px;
+}
+
+.sideNavbar h3 {
+  color: white;
+  font-size: 18px;
+  margin: 0 0 10px 5px;
+  font-weight: bold;
+}

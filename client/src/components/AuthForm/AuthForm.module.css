@@ -1,0 +1,77 @@
+/* components/AuthForm/AuthForm.module.css */
+.authContainer {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.authContainer h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.formGroup { /* Changed class name */
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.formGroup label { /* Changed class name */
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.formGroup input[type="email"], /* Changed class name */
+.formGroup input[type="password"],
+.formGroup input[type="text"] {
+    width: calc(100% - 20px);
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    direction: ltr; /* Ensure LTR for email/password */
+}
+
+.authContainer button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.authContainer button:hover {
+    background-color: #0056b3;
+}
+
+.authContainer button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.authSwitch { /* Changed class name */
+    margin-top: 25px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.authSwitch a { /* Changed class name */
+    color: #007bff;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.authSwitch a:hover { /* Changed class name */
+    text-decoration: underline;
+}

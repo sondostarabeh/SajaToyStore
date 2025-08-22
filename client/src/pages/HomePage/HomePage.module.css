@@ -1,0 +1,39 @@
+.homepage {
+  background: linear-gradient(180deg, #ffd6f0 0%, #ff99cc 100%);
+  min-height: 100vh;
+  padding-top: 100px; /* רווח מתחת ל-header */
+}
+
+.mainContent {
+  margin-right: 250px; /* מקום ל-SideNavbar */
+  padding: 20px;
+  text-align: center;
+}
+
+.heroImage {
+  max-width: 100%;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 15px rgba(204, 51, 153, 0.25);
+}
+
+.shopNow {
+  background: #ff3385;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.shopNow:hover {
+  background: #cc0066;
+}
+.themeImage{  
+  max-width: 100%;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 15px rgba(204, 51, 153, 0.25);
+}
